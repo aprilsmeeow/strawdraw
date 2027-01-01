@@ -1,0 +1,12 @@
+*.exe
+*.ini
+*-detect.txt
+*-size.txt
+vendor/libwebp/lib/
+src/main.cpp
+src/painter.h
+auto-screenshot.png
+gui-screenshot.png
+layers-screenshot.png
+light-main.png
+dark-main.png
